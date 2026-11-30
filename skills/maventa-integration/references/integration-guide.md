@@ -3,7 +3,7 @@
 Index of the Integration Guide section of the Maventa documentation: one line per page with its summary.
 Fetch a page by its `.md` URL to read it; the summaries are not enough to answer from.
 
-Snapshot from 2026-11-26. The live index is https://documentation.maventa.com/llms.txt: read it if a
+Snapshot from 2026-11-30. The live index is https://documentation.maventa.com/llms.txt: read it if a
 URL here returns 404 or a page you expect is missing.
 
 ## Integration Guide
@@ -20,7 +20,7 @@ URL here returns 404 or a page you expect is missing.
 - [Printing](https://documentation.maventa.com/integration-guide/invoice-sending/printing.md): Deliver invoices as printed letters with the Maventa print service: activate it, force the print route, meet the PDF template rules, and handle attachments and errors.
   - [Printing (Germany)](https://documentation.maventa.com/integration-guide/invoice-sending/printing/de.md): Print rules for German senders: invoices are produced at the Finnish facility, with template and colour options, attachment limits, C6, C5 and C4 envelopes and delivery schedules.
   - [Printing (Denmark)](https://documentation.maventa.com/integration-guide/invoice-sending/printing/dk.md): Print rules for Danish senders: invoices are produced and mailed from Norway under Norwegian rules, covering template, colour, attachments, C5 and C4 envelopes and delivery.
-  - [Printing (Finland)](https://documentation.maventa.com/integration-guide/invoice-sending/printing/fi.md): Print rules for Finnish senders: template and cover sheet options, colour, attachments, envelope sizes, Priority and Economy letter classes, OmaPosti and the e-instruction page.
+  - [Printing (Finland)](https://documentation.maventa.com/integration-guide/invoice-sending/printing/fi.md): Print rules for Finnish senders: template and cover sheet options, colour, attachments, envelope sizes, Priority and Economy letter classes and OmaPosti.
   - [Printing (Netherlands)](https://documentation.maventa.com/integration-guide/invoice-sending/printing/nl.md): Print rules for Dutch senders: your own invoice image with an automatic cover sheet, colour printing by default, attachments enabled by default and same-day mail handover.
   - [Printing (Norway)](https://documentation.maventa.com/integration-guide/invoice-sending/printing/no.md): Print rules for Norwegian senders: template and layout rules, colour option, attachments, C5 and C4 envelope sizes, delivery schedules and automatic return post handling.
   - [Printing (Other countries)](https://documentation.maventa.com/integration-guide/invoice-sending/printing/other.md): Print rules for countries without a local print facility, such as Estonia, Belgium, Iceland and Poland: invoices are printed and mailed from Finland under Finnish rules.

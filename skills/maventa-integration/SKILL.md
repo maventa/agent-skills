@@ -14,8 +14,8 @@ description: >-
   about the Maventa testing and production environments.
 license: MIT
 metadata:
-  version: "1.0.3"
-  generated: "2026-11-26"
+  version: "1.0.4"
+  generated: "2026-11-30"
   source: "https://documentation.maventa.com"
 ---
 
