@@ -3,7 +3,7 @@
 Index of the Integration Guide section of the Maventa documentation: one line per page with its summary.
 Fetch a page by its `.md` URL to read it; the summaries are not enough to answer from.
 
-Snapshot from 2026-11-30. The live index is https://documentation.maventa.com/llms.txt: read it if a
+Snapshot from 2026-12-01. The live index is https://documentation.maventa.com/llms.txt: read it if a
 URL here returns 404 or a page you expect is missing.
 
 ## Integration Guide
@@ -59,7 +59,7 @@ URL here returns 404 or a page you expect is missing.
 
 ## Account management
 
-- [Companies and Settings](https://documentation.maventa.com/integration-guide/account-management/companies-and-settings.md): Open, configure and authenticate Maventa company accounts through the API or UI, with supported identifiers per country, Visma Sign authentication, partner accounts and data retention.
+- [Companies and Settings](https://documentation.maventa.com/integration-guide/account-management/companies-and-settings.md): Open, configure and authenticate Maventa company accounts via API or UI: supported identifiers per country, Netvisor Sign (formerly Visma Sign) authentication, partner accounts and data retention.
 - [Department Company](https://documentation.maventa.com/integration-guide/account-management/department-company.md): Register locations or subsidiaries as Maventa Department Companies, each with its own GLN address and inbox under one parent company, including Peppol registration and limitations.
 - [Users](https://documentation.maventa.com/integration-guide/account-management/users.md): Create and manage Maventa users and API users, assign user or admin roles, configure user settings and understand the automatic deletion policy for inactive accounts.
 - [Billing](https://documentation.maventa.com/integration-guide/account-management/billing.md): Understand how Maventa bills partners per transaction based on the vendor API key, read the monthly transaction report and fetch billed counts with the Billing API v2.

@@ -3,7 +3,7 @@
 Index of the API Specification section of the Maventa documentation: one line per page with its summary.
 Fetch a page by its `.md` URL to read it; the summaries are not enough to answer from.
 
-Snapshot from 2026-11-30. The live index is https://documentation.maventa.com/llms.txt: read it if a
+Snapshot from 2026-12-01. The live index is https://documentation.maventa.com/llms.txt: read it if a
 URL here returns 404 or a page you expect is missing.
 
 ## API Specification
