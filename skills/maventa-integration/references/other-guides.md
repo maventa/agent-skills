@@ -3,7 +3,7 @@
 Index of standalone Maventa documentation pages outside the main sections: one line per page with its summary.
 Fetch a page by its `.md` URL to read it; the summaries are not enough to answer from.
 
-Snapshot from 2026-12-04. The live index is https://documentation.maventa.com/llms.txt: read it if a
+Snapshot from 2026-12-09. The live index is https://documentation.maventa.com/llms.txt: read it if a
 URL here returns 404 or a page you expect is missing.
 
 - [AutoScan](https://documentation.maventa.com/autoscan.md): Receive PDF invoices as e-invoices with AutoScan: suppliers email PDFs to a scan address and Smartscan extracts the data with VERIFIED checks. Compared with Scan Network.

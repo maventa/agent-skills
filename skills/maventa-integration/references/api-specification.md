@@ -3,7 +3,7 @@
 Index of the API Specification section of the Maventa documentation: one line per page with its summary.
 Fetch a page by its `.md` URL to read it; the summaries are not enough to answer from.
 
-Snapshot from 2026-12-04. The live index is https://documentation.maventa.com/llms.txt: read it if a
+Snapshot from 2026-12-09. The live index is https://documentation.maventa.com/llms.txt: read it if a
 URL here returns 404 or a page you expect is missing.
 
 ## API Specification
@@ -150,6 +150,7 @@ URL here returns 404 or a page you expect is missing.
     - `DELETE /v2/services/intrum/receivables`: Disable the Intrum collection services
     - `GET /v2/services/ropo/receivables`: Current state of the Ropo collection services
     - `PUT /v2/services/ropo/receivables`: Start the Ropo collection services onboarding
+    - `DELETE /v2/services/ropo/receivables`: Disable the Ropo collection services
     - `GET /v2/services/receivables`: Current state of the collection services
     - `GET /v1/services/receivables`: Current state of the collection services
     - `PUT /v1/services/receivables`: Start the collection services onboarding
