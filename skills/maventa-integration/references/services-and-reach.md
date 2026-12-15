@@ -38,7 +38,7 @@ URL here returns 404 or a page you expect is missing.
 
 ## France
 
-- [e-invoicing in France](https://documentation.maventa.com/services-and-reach/france.md): Prepare for the French e-invoicing mandate with Maventa: receiving via partner platform MySupply, SIREN and SIRET, the Annuaire, EN16931-FR and Factur-X, lifecycle statuses.
+- [e-invoicing in France](https://documentation.maventa.com/services-and-reach/france.md): Prepare for the French e-invoicing mandate with Maventa: receiving via the certified platform Inexchange ApS, SIREN and SIRET, the Annuaire, EN16931-FR and Factur-X, lifecycle statuses.
 
 ## Germany
 
