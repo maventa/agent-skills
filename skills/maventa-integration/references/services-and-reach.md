@@ -3,7 +3,7 @@
 Index of the Services & Reach section of the Maventa documentation: one line per page with its summary.
 Fetch a page by its `.md` URL to read it; the summaries are not enough to answer from.
 
-Snapshot from 2026-12-14. The live index is https://documentation.maventa.com/llms.txt: read it if a
+Snapshot from 2026-12-15. The live index is https://documentation.maventa.com/llms.txt: read it if a
 URL here returns 404 or a page you expect is missing.
 
 ## Services & Reach
@@ -18,7 +18,7 @@ URL here returns 404 or a page you expect is missing.
 
 ## Sweden
 
-- [e-invoicing in Sweden](https://documentation.maventa.com/services-and-reach/sweden.md): Send and receive e-invoices in Sweden through Maventa: Peppol, the Swedish operator network and InExchange, the NEA registry, Svefaktura, and Kivra and Billo for consumers.
+- [e-invoicing in Sweden](https://documentation.maventa.com/services-and-reach/sweden.md): Send and receive e-invoices in Sweden through Maventa: Peppol, the Swedish operator network and Inexchange, the NEA registry, Svefaktura, and Kivra and Billo for consumers.
 
 ## Norway
 
