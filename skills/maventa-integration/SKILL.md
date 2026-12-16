@@ -14,14 +14,15 @@ description: >-
   about the Maventa testing and production environments.
 license: MIT
 metadata:
-  version: "1.0.10"
-  generated: "2026-12-15"
+  version: "1.0.11"
+  generated: "2026-12-16"
   source: "https://documentation.maventa.com"
 ---
 
 # Maventa integration
 
-Maventa is an e-invoicing and e-document exchange service (part of Visma). An
+Maventa is an e-invoicing and e-document exchange service of Inexchange Oy
+(formerly Maventa Oy), part of Visma. An
 ERP, accounting or billing system integrates with it over an API to send and
 receive invoices and other business documents through Peppol, operator
 networks, consumer channels (online banks, digital mailboxes), email and print.
