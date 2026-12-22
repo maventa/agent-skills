@@ -139,7 +139,6 @@ URL here returns 404 or a page you expect is missing.
     - `PATCH /v1/service_levels/{customer_bid}`: Set service level for customer
     - `GET /v1/reports/settlement`: Settlement Report for the given interval.
     - `GET /v1/reports/credit_loss_recommendation`: Credit Loss Recommendation Report for the given interval.
-    - `POST /v1/webhooks/ropo`: Ropo webhook endpoint
     - `GET /v2/services/amili/receivables`: Current state of the Amili collection services
     - `PUT /v2/services/amili/receivables`: Start the Amili collection services onboarding
     - `PATCH /v2/services/amili/receivables`: Update the Amili collection services
