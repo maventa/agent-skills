@@ -3,7 +3,7 @@
 Index of the Services & Reach section of the Maventa documentation: one line per page with its summary.
 Fetch a page by its `.md` URL to read it; the summaries are not enough to answer from.
 
-Snapshot from 2026-12-16. The live index is https://documentation.maventa.com/llms.txt: read it if a
+Snapshot from 2026-12-22. The live index is https://documentation.maventa.com/llms.txt: read it if a
 URL here returns 404 or a page you expect is missing.
 
 ## Services & Reach
@@ -75,3 +75,7 @@ URL here returns 404 or a page you expect is missing.
 ## Spain
 
 - [e-invoicing in Spain](https://documentation.maventa.com/services-and-reach/spain.md): Check the state of e-invoicing in Spain: B2G via FACe since 2015 and the Crea y Crece B2B mandate from October 2027. Maventa support for Spain is not yet decided.
+
+## United Arab Emirates
+
+- [e-invoicing in the United Arab Emirates](https://documentation.maventa.com/services-and-reach/united-arab-emirates.md): Prepare for the UAE e-invoicing mandate: the Peppol five-corner model, the 2027 phases, PINT AE invoices, TIN identifiers with scheme 0235, and Maventa's planned support.
