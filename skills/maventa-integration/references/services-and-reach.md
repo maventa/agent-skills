@@ -3,7 +3,7 @@
 Index of the Services & Reach section of the Maventa documentation: one line per page with its summary.
 Fetch a page by its `.md` URL to read it; the summaries are not enough to answer from.
 
-Snapshot from 2026-12-22. The live index is https://documentation.maventa.com/llms.txt: read it if a
+Snapshot from 2026-12-31. The live index is https://documentation.maventa.com/llms.txt: read it if a
 URL here returns 404 or a page you expect is missing.
 
 ## Services & Reach
@@ -66,7 +66,7 @@ URL here returns 404 or a page you expect is missing.
 
 ## Slovakia
 
-- [e-invoicing in Slovakia](https://documentation.maventa.com/services-and-reach/slovakia.md): Check the state of e-invoicing in Slovakia and the 2027 domestic Peppol mandate. Maventa support for Slovakia is in development, planned for the end of 2026.
+- [e-invoicing in Slovakia](https://documentation.maventa.com/services-and-reach/slovakia.md): Register Slovak companies with their IČO, and send, receive and report domestic invoices over Peppol through Maventa, as the 2027 Slovak e-invoicing mandate requires.
 
 ## Lithuania
 
